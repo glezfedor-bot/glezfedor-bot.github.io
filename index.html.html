@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glez — создание сайтов для бизнеса</title>
+<meta name="description" content="Glez разрабатывает сайты для бизнеса: лендинги, корпоративные сайты, интернет-магазины.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F7FA;--fg:#0E1A2B;--mut:#566277;--card:#FFFFFF;--line:#D9DFE8;--acc:#1D4ED8;--acc-t:#1D4ED8;--on:#FFFFFF;--navy:#0B1730;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1220;--fg:#E7ECF4;--mut:#98A4B8;--card:#111C30;--line:#22304A;--acc:#3566E8;--acc-t:#7FA3FF;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1220;--fg:#E7ECF4;--mut:#98A4B8;--card:#111C30;--line:#22304A;--acc:#3566E8;--acc-t:#7FA3FF;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--acc-t);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:22px;letter-spacing:-.3px}
+.logo i{font-style:normal;color:var(--acc-t)}
+nav{display:flex;align-items:center;gap:24px;font-weight:500;font-size:15px}
+nav a:hover{color:var(--acc-t)}
+.tg{background:var(--acc);color:var(--on);font:600 15px/1 Inter,sans-serif;padding:14px 24px;border-radius:6px;display:inline-block;border:0;cursor:pointer}
+.tg:hover{filter:brightness(1.1)}
+.ghost{border:1px solid var(--line);padding:13px 24px;border-radius:6px;font-weight:600;font-size:15px;display:inline-block;background:var(--card)}
+#theme{border:1px solid var(--line);background:none;color:var(--fg);width:36px;height:36px;border-radius:6px;cursor:pointer;font-size:16px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:88px 0 72px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--acc-t);margin-bottom:20px}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.08;letter-spacing:-1.5px;font-weight:700;margin:0 0 24px}
+h1 em{font-style:normal;color:var(--acc-t)}
+.lead{font-size:19px;color:var(--mut);max-width:540px;margin:0 0 36px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.win{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.dots{display:flex;gap:6px;margin-bottom:16px}
+.dots b{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.s{height:12px;border-radius:3px;background:var(--line);margin-bottom:10px}
+.s.a{background:var(--acc);width:40%;height:20px}
+.blocks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:20px}
+.blocks div{height:64px;border-radius:6px;background:var(--line)}
+.blocks div:first-child{background:var(--acc)}
+section{padding:72px 0}
+.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,4.5vw,38px);line-height:1.15;letter-spacing:-.8px;font-weight:700;margin:0 0 12px}
+.sub{color:var(--mut);margin:0 0 40px;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px}
+.alt .card{background:var(--bg)}
+.card h3{font-size:19px;margin:0 0 8px;letter-spacing:-.2px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.n{font-weight:600;font-size:13px;letter-spacing:1px;color:var(--acc-t);margin-bottom:16px;display:block}
+.price{font-size:32px;font-weight:700;letter-spacing:-1px;margin:16px 0 4px}
+.price small{display:block;font-size:14px;font-weight:400;color:var(--mut);letter-spacing:0}
+.plan ul{list-style:none;margin:20px 0 24px;padding:0;font-size:15px}
+.plan li{padding:9px 0;border-top:1px solid var(--line)}
+.plan li::before{content:"✓ ";color:var(--acc-t);font-weight:700}
+.plan .tg,.plan .ghost{width:100%;text-align:center}
+.hot{border:2px solid var(--acc)}
+.note{color:var(--mut);font-size:14px;margin:24px 0 0}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:400 16px/1.4 Inter,sans-serif}
+textarea{min-height:110px;resize:vertical}
+#res{font-size:15px;color:var(--mut);margin:0;min-height:24px}
+#res a{color:var(--acc-t);font-weight:600;text-decoration:underline}
+footer{padding:32px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:820px){.hero,.contact{grid-template-columns:1fr;gap:32px}.hero{padding-top:48px}nav a.l{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top">Glez<i>.</i></a>
+<nav>
+<a class="l" href="#services">Услуги</a><a class="l" href="#process">Процесс</a><a class="l" href="#prices">Цены</a>
+<button id="theme" type="button" aria-label="Сменить тему">◐</button>
+<a class="tg" href="#contact">Оставить заявку</a>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<div class="eyebrow">Разработка сайтов для бизнеса</div>
+<h1>Сайты, которые <em>работают</em> на ваш результат</h1>
+<p class="lead">Glez проектирует и запускает сайты для компаний любого масштаба: от лендинга до интернет-магазина.</p>
+<div class="btns"><a class="tg" href="#contact">Обсудить проект</a><a class="ghost" href="#prices">Стоимость</a></div>
+</div>
+<div class="win" aria-hidden="true"><div class="dots"><b></b><b></b><b></b></div><div class="s a"></div><div class="s" style="width:90%"></div><div class="s" style="width:70%"></div><div class="blocks"><div></div><div></div><div></div></div></div>
+</div>
+
+<section id="services" class="alt"><div class="wrap">
+<h2>Услуги</h2><p class="sub">Берём на себя сайт целиком: от идеи до запуска.</p>
+<div class="grid">
+<div class="card"><span class="n">01</span><h3>Лендинги</h3><p>Одна страница, одна цель: заявка, звонок или покупка.</p></div>
+<div class="card"><span class="n">02</span><h3>Корпоративные сайты</h3><p>Услуги, команда, кейсы и контакты в чёткой структуре.</p></div>
+<div class="card"><span class="n">03</span><h3>Интернет-магазины</h3><p>Каталог, корзина и оплата, которыми удобно пользоваться.</p></div>
+<div class="card"><span class="n">04</span><h3>Поддержка</h3><p>Правки, обновления, скорость и базовое SEO после запуска.</p></div>
+</div></div></section>
+
+<section id="process"><div class="wrap">
+<h2>Как мы работаем</h2><p class="sub">Четыре понятных этапа без сюрпризов.</p>
+<div class="grid">
+<div class="card"><span class="n">ЭТАП 1</span><h3>Бриф</h3><p>Изучаем бизнес, аудиторию и цель сайта.</p></div>
+<div class="card"><span class="n">ЭТАП 2</span><h3>Дизайн</h3><p>Согласовываем макет до начала разработки.</p></div>
+<div class="card"><span class="n">ЭТАП 3</span><h3>Разработка</h3><p>Адаптивная вёрстка, быстрая загрузка, аналитика.</p></div>
+<div class="card"><span class="n">ЭТАП 4</span><h3>Запуск</h3><p>Публикуем сайт и остаёмся на связи.</p></div>
+</div></div></section>
+
+<section id="prices" class="alt"><div class="wrap">
+<h2>Стоимость</h2><p class="sub">Ориентировочные цены. Точную сумму назовём после брифа.</p>
+<div class="grid plan">
+<div class="card"><h3>Лендинг</h3><div class="price">от 15 000 ₽<small>одностраничный сайт</small></div><ul><li>Адаптив под телефон</li><li>Форма или кнопка связи</li><li>Подключение аналитики</li></ul><a class="ghost" href="#contact">Заказать</a></div>
+<div class="card hot"><h3>Корпоративный сайт</h3><div class="price">от 40 000 ₽<small>несколько страниц</small></div><ul><li>Индивидуальный дизайн</li><li>Базовое SEO</li><li>Аналитика и формы заявок</li></ul><a class="tg" href="#contact">Заказать</a></div>
+<div class="card"><h3>Интернет-магазин</h3><div class="price">от 80 000 ₽<small>онлайн-продажи</small></div><ul><li>Каталог и корзина</li><li>Приём оплаты</li><li>Удобная админка</li></ul><a class="ghost" href="#contact">Заказать</a></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+<div>
+<h2>Оставить заявку</h2>
+<p class="sub">Опишите задачу в двух словах. Заявка откроется в Telegram, и мы ответим там.</p>
+<a class="ghost" href="https://t.me/Tim_Glezz" target="_blank" rel="noopener">Написать в Telegram</a>
+</div>
+<form id="f" novalidate>
+<label>Ваше имя<input id="fn" required autocomplete="name"></label>
+<label>Telegram или телефон<input id="fc" required autocomplete="off"></label>
+<label>Что нужно<select id="ft"><option>Лендинг</option><option>Корпоративный сайт</option><option>Интернет-магазин</option><option>Другое</option></select></label>
+<label>Задача<textarea id="fm"></textarea></label>
+<button class="tg" type="submit">Отправить заявку</button>
+<p id="res" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Glez. Разработка сайтов для бизнеса.</div></footer>
+
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+var r=document.documentElement,d=r.getAttribute('data-theme');
+var dark=d?d==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+r.setAttribute('data-theme',dark?'light':'dark');
+});
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var n=document.getElementById('fn').value.trim(),c=document.getElementById('fc').value.trim(),
+t=document.getElementById('ft').value,m=document.getElementById('fm').value.trim(),res=document.getElementById('res');
+if(!n||!c){res.textContent='Укажите имя и способ связи.';return;}
+var text='Здравствуйте! Заявка с сайта Glez.\nИмя: '+n+'\nКонтакт: '+c+'\nЧто нужно: '+t+(m?'\nЗадача: '+m:'');
+var url='https://t.me/Tim_Glezz?text='+encodeURIComponent(text);
+res.innerHTML='Заявка готова. <a href="'+url+'" target="_blank" rel="noopener">Отправить в Telegram</a>';
+});
+</script>
+</body>
+</html>
