@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TimGlez: сайты для бизнеса</title>
+<meta name="claude:search" content="Демо-лендинг веб-студии TimGlez о создании сайтов. При прокрутке красные 3D-кубики перестраиваются в разные фигуры, крупная надпись едет по экрану, внизу кнопка связи в Telegram.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#3d0a1a;--ink:#fff1ec;--red:#ffc457;--mute:#f0c9cf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);color-scheme:dark}
+h2{color:#ffc457}
+.box h3{color:#ff9fb2}
+.big{color:#ff6f91}
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 80% 15%,#7a1535,transparent 60%),radial-gradient(circle at 10% 85%,#58123f,transparent 55%),var(--bg) fixed;color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.big{position:fixed;bottom:2vh;left:0;font:800 34vw/1 Unbounded,sans-serif;white-space:nowrap;opacity:.07;will-change:transform}
+main{position:relative;z-index:1}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:7vw 6vw 10vh}
+@media(min-width:800px){section{justify-content:center;max-width:52%}}
+h1,h2{font-family:Unbounded,sans-serif;font-weight:800;line-height:1.12;overflow-wrap:break-word}
+h1{font-size:clamp(30px,5vw,68px)}
+h2{font-size:clamp(26px,3.6vw,48px)}
+p{color:var(--mute);margin-top:16px;max-width:38ch;text-shadow:0 0 8px var(--bg),0 0 8px var(--bg)}
+a{display:inline-block;margin-top:24px;background:var(--red);color:#3d0a1a;font-weight:600;text-decoration:none;padding:15px 26px;border-radius:40px}
+section>*{position:relative}
+section:not(:first-child){min-height:80vh;justify-content:center}
+.box{margin-top:20px;width:100%;max-width:520px;padding:4px 20px 20px;border-radius:16px;background:color-mix(in srgb,var(--bg) 88%,transparent)}
+.box p{text-shadow:none}
+.box h3{font-size:18px;margin-top:18px;line-height:1.3}
+.box h3+p{margin-top:4px}
+ol.box{padding-left:44px}
+ol.box li::marker{color:var(--red);font-weight:600}
+.plan{background:#54102a;border:1px solid #a8496a;padding-top:6px}
+.plan b{display:block;margin-top:12px;font:800 36px/1.2 Unbounded,sans-serif;color:#ffe600}
+.plan ul{margin-top:14px;padding-left:20px}
+.plan a{display:block;text-align:center}
+.hit{background:#fff1ec;color:#3d0a1a;border:3px solid #ffe600}
+.hit h3,.hit b,.hit p{color:#7a1535}
+.hit a{background:#7a1535;color:#fff}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="big" aria-hidden="true">САЙТЫ САЙТЫ</div>
+<canvas id="c"></canvas>
+<main>
+<section><h1>Сайт, который хочется листать</h1><p>TimGlez делает сайты для бизнеса. Прокрутите, и кубики перестроятся.</p></section>
+<section><h2>Пишем код под ваше дело</h2><p>Ресторану нужно меню и бронь, риэлтору заявки, клинике запись. Структуру строим вокруг того, что нужно вашим клиентам.</p><div class="box"><h3>Лендинг</h3><p>Одна страница об услуге или товаре с кнопкой заявки. Подходит для старта и рекламы.</p><h3>Сайт компании</h3><p>Разделы об услугах, работах и контактах, чтобы клиент нашёл ответы сам.</p><h3>Меню или каталог</h3><p>Позиции с фото и описанием, удобно открывать с телефона.</p></div></section>
+<section><h2>Как проходит сделка</h2><ol class="box"><li><h3>Заявка</h3><p>Вы пишете в Telegram, чем занимаетесь и что нужно.</p></li><li><h3>Обсуждение</h3><p>Разбираем цели, разделы и примеры сайтов, которые вам нравятся.</p></li><li><h3>Договорённости</h3><p>До начала работы фиксируем цену, срок, состав работ и порядок оплаты.</p></li><li><h3>Макет</h3><p>Показываю, как будет выглядеть сайт. Вы говорите, что изменить.</p></li><li><h3>Разработка</h3><p>Собираю сайт и проверяю его на телефоне и компьютере.</p></li><li><h3>Правки и запуск</h3><p>Вносим согласованные правки и выкладываем сайт в интернет.</p></li><li><h3>Передача</h3><p>Отдаю доступы и объясняю, как обращаться за изменениями.</p></li></ol></section>
+<section><h2>Честные цены</h2><div class="box"><p>Цена фиксируется до начала работы. Оплата: 50% после согласования макета, 50% перед запуском.</p></div>
+<article class="box plan"><h3>Старт: сайт-визитка</h3><b>10 000 ₽</b><p>Страница, которая объясняет, чем вы занимаетесь, и ведёт клиента в Telegram.</p><ul><li>Одна страница с текстом и фото</li><li>Кнопка Telegram</li><li>Для телефона и компьютера</li><li>Запуск за 2 дня</li></ul><a href="https://t.me/Tim_Glez_Site" target="_blank" rel="noopener">Заказать</a></article>
+<article class="box plan hit"><h3>Бизнес: лендинг с портфолио</h3><b>15 000 ₽</b><p>Оптимальный вариант для компаний и экспертов.</p><ul><li>Дизайн под ваш бренд</li><li>Галерея работ</li><li>Форма заявок и Telegram</li><li>Базовая SEO-настройка</li></ul><a href="https://t.me/Tim_Glez_Site" target="_blank" rel="noopener">Заказать</a></article>
+<article class="box plan"><h3>Премиум: многостраничный сайт</h3><b>от 20 000 ₽</b><p>Когда одной страницы уже мало.</p><ul><li>Всё из тарифа «Бизнес»</li><li>Несколько страниц</li><li>Каталог товаров или услуг</li><li>Индивидуальный дизайн</li></ul><a href="https://t.me/Tim_Glez_Site" target="_blank" rel="noopener">Заказать</a></article>
+<div class="box"><p>Домен и хостинг оплачиваются отдельно и оформляются на вас. Помогу выбрать и подключить.</p></div></section>
+<section><h2>Удобно с телефона</h2><p>Крупные кнопки, читаемый текст и анимация, подстроенная под маленький экран.</p><div class="box"><h3>Что подготовить</h3><p>Название, описание услуг, цены, фото и контакты. Если чего-то нет, обсудим, чем заменить.</p><h3>Сколько стоит и сколько ждать</h3><p>Зависит от тарифа и объёма. Цену и срок фиксируем до начала работы.</p></div></section>
+<section><h2>Обсудим ваш сайт?</h2><p>Напишите, чем занимаетесь и какой сайт нужен.</p><a href="https://t.me/Tim_Glez_Site" target="_blank" rel="noopener">Написать в Telegram</a></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+const big=document.querySelector('.big');
+if(!window.THREE)return;
+let r;try{r=new THREE.WebGLRenderer({canvas:document.getElementById('c'),alpha:true,antialias:true})}catch(e){return}
+r.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,200);cam.position.z=60;
+scene.add(new THREE.HemisphereLight(0xffffff,0x555566,.85));
+const sun=new THREE.DirectionalLight(0xffffff,.55);sun.position.set(3,5,8);scene.add(sun);
+const N=innerWidth<800?420:700;
+const mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(.95,.95,.95),new THREE.MeshLambertMaterial({color:0xffffff,emissive:0x2a2a2a}),N);
+const pal=[0xffe600,0xff1f6b,0x00e5ff,0xff7a00,0xffffff].map(v=>new THREE.Color(v));
+for(let n=0;n<N;n++)mesh.setColorAt(n,pal[n%pal.length]);
+scene.add(mesh);
+const rnd=s=>(Math.random()-.5)*s;
+// фигура = точки с нарисованного на canvas текста
+function shape(t){
+  const k=document.createElement('canvas');k.width=120;k.height=60;
+  const x=k.getContext('2d');x.font='900 44px Arial';x.font='900 '+Math.min(44,44*116/x.measureText(t).width)+'px Arial';x.textAlign='center';x.textBaseline='middle';x.fillText(t,60,32);
+  const d=x.getImageData(0,0,120,60).data,p=[];
+  for(let j=0;j<60;j+=2)for(let i=0;i<120;i+=2)if(d[(j*120+i)*4+3]>128)p.push([(i-60)/2,(30-j)/2,0]);
+  p.sort(()=>Math.random()-.5);
+  return Array.from({length:N},(_,n)=>{const q=p[n%p.length],z=n<p.length?0:-1-(n/p.length|0);return[q[0],q[1],z]});
+}
+const cloud=Array.from({length:N},()=>[rnd(46),rnd(36),rnd(30)]);
+const shapes=[shape('TimGlez'),shape('</>'),shape('TG'),shape(':)')];
+const cur=cloud.map(a=>a.slice()),o=new THREE.Object3D();
+let w,h,scale,ox,oy;
+function size(){
+  w=innerWidth;h=innerHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+  const vh=2*60*Math.tan(20*Math.PI/180),vw=vh*w/h,wide=w>=800;
+  scale=Math.min(1,(wide?vw*.46:vw*.92)/60);ox=wide?vw*.24:0;oy=wide?0:vh*.2;
+}
+addEventListener('resize',size);size();
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function frame(t){
+  const max=document.documentElement.scrollHeight-h,s=Math.max(0,Math.min(3,scrollY/(max||1)*3));
+  const i=Math.min(2,s|0),f=s-i,g=Math.max(0,Math.min(1,(f-.3)/.4)),e=g*g*(3-2*g),burst=still?0:Math.sin(e*Math.PI)**2*.4;
+  for(let n=0;n<N;n++){
+    const a=shapes[i][n],b=shapes[i+1][n],c=cur[n];
+    for(let k=0;k<3;k++){const to=a[k]+(b[k]-a[k])*e+cloud[n][k]*burst;c[k]+=(to-c[k])*(still?1:.22)}
+    o.position.set(c[0],c[1],c[2]);
+    const spin=still?0:burst*4;
+    o.rotation.set(spin+.3,spin+.3,0);o.scale.setScalar(still?1:1+Math.max(0,Math.sin(t*.004-c[0]*.15))**8*.45);o.updateMatrix();mesh.setMatrixAt(n,o.matrix);
+  }
+  mesh.instanceMatrix.needsUpdate=true;
+  mesh.scale.setScalar(scale);mesh.position.set(ox,oy,0);
+  mesh.rotation.y=still?0:Math.sin(t*.0007)*.25;
+  if(!still)big.style.transform='translateX('+(-scrollY*.5)+'px)';
+  r.render(scene,cam);requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
